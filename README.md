@@ -26,12 +26,12 @@ Rather than building isolated class assignments, this repository tracks the iter
 
 ```text
 cloud-retail-portfolio/
+├── index.html                 # Semantic storefront & catalog UI
 ├── frontend/
-│   ├── index.html             # Semantic storefront & catalog UI
 │   ├── css/
 │   │   └── styles.css         # Responsive layout & design tokens
-│   ├── js/
-│   │   └── app.js             # Client-side interactivity (In Progress)
+│   └── js/
+│       └── app.js             # Client-side interactivity (In Progress)
 ├── assets/
 │   └── images/                # Product & architecture visuals
 ├── backend/
@@ -78,11 +78,11 @@ This project grows alongside my coursework at Lansing Community College:
    ```
 
 2. **Preview the frontend:**
-   Open `frontend/index.html` directly in any modern web browser, or run a local development server:
+   Open `index.html` directly in any modern web browser, or run a local development server from the repository root:
    ```bash
    python -m http.server 8000
    ```
-   Then visit `http://localhost:8000/frontend/` in your browser.
+   Then visit `http://localhost:8000/` in your browser.
 
 ---
 
