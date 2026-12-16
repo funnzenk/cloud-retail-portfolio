@@ -267,13 +267,52 @@
     </section>
   </main>
 
+ <!-- Architecture & Roadmap Section -->
+  <section id="about" class="architecture-section" aria-labelledby="architecture-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="architecture-heading">System Architecture &amp; Cloud Roadmap</h2>
+        <p>
+          Designed as an iterative full-stack retail platform—starting with a static storefront and Python inventory engine, and evolving toward a serverless AWS deployment.
+        </p>
+      </div>
+
+      <div class="architecture-grid">
+        <!-- Tier 1: Frontend -->
+        <article class="arch-card">
+          <span class="arch-badge">Phase 1 &bull; Live</span>
+          <h3>HTML5, CSS3 &amp; Vanilla JS Frontend</h3>
+          <p>
+            Semantic, responsive storefront hosted on GitHub Pages. Handles client-side category filtering, live SKU search, stock badge states, and <code>localStorage</code> cart persistence without external framework overhead.
+          </p>
+        </article>
+
+        <!-- Tier 2: Backend / Inventory Logic -->
+        <article class="arch-card">
+          <span class="arch-badge">Phase 2 &bull; Core Logic</span>
+          <h3>Python Inventory &amp; Automated Testing</h3>
+          <p>
+            Structured JSON catalog (<code>data/inventory.json</code>) paired with Python inventory validation, stock deduction workflows, order subtotal calculations, and automated unit tests to prevent overselling out-of-stock SKUs.
+          </p>
+        </article>
+
+        <!-- Tier 3: AWS Cloud Roadmap -->
+        <article class="arch-card">
+          <span class="arch-badge">Phase 3 &bull; Roadmap</span>
+          <h3>AWS Serverless &amp; Cloud Migration</h3>
+          <p>
+            Planned migration to Amazon S3 + CloudFront for static hosting, backed by AWS Lambda, API Gateway, and DynamoDB to process real-time inventory updates and persistent checkout transactions.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer -->
-  <footer id="about" class="site-footer">
+  <footer class="site-footer">
     <div class="container">
       <p>Built as an ongoing Cloud Computing (Full-Stack Java) portfolio project &bull; Lansing, MI</p>
     </div>
   </footer>
-
-  <script src="frontend/js/app.js"></script>
 </body>
 </html>
