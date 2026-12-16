@@ -149,4 +149,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
   updateCartCount();
 });
-});
+
