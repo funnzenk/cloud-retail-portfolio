@@ -1,0 +1,20 @@
+[
+  {
+    "sku": "MUG-001",
+    "name": "Studio Ceramic Mug",
+    "price": 24.0,
+    "quantity": 18
+  },
+  {
+    "sku": "TOTE-001",
+    "name": "Market Canvas Tote",
+    "price": 32.0,
+    "quantity": 12
+  },
+  {
+    "sku": "BOTTLE-001",
+    "name": "Trail Water Bottle",
+    "price": 38.0,
+    "quantity": 9
+  }
+]
