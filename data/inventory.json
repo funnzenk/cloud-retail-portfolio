@@ -1,1 +1,103 @@
-# Mock inventory database
+[
+  {
+    "product_id": 1001,
+    "sku": "TECH-KB-001",
+    "name": "Mechanical Wireless Keyboard",
+    "category": "Peripherals",
+    "price": 89.99,
+    "stock_quantity": 24,
+    "image_url": "assets/images/keyboard.jpg",
+    "description": "Compact 75% wireless mechanical keyboard with hot-swappable tactile switches and USB-C charging."
+  },
+  {
+    "product_id": 1002,
+    "sku": "TECH-DK-014",
+    "name": "8-in-1 USB-C Workstation Dock",
+    "category": "Peripherals",
+    "price": 64.50,
+    "stock_quantity": 12,
+    "image_url": "assets/images/usbc-dock.jpg",
+    "description": "Dual HDMI 4K output, Gigabit Ethernet, SD card reader, and 100W Power Delivery pass-through."
+  },
+  {
+    "product_id": 1003,
+    "sku": "TECH-NW-009",
+    "name": "Wi-Fi 6E Dual-Band Router",
+    "category": "Networking",
+    "price": 149.00,
+    "stock_quantity": 3,
+    "image_url": "assets/images/wifi-router.jpg",
+    "description": "High-throughput home lab router with VLAN tagging, WPA3 security, and built-in OpenVPN server."
+  },
+  {
+    "product_id": 1004,
+    "sku": "TECH-MN-021",
+    "name": "27-Inch 4K IPS Developer Monitor",
+    "category": "Monitors",
+    "price": 329.99,
+    "stock_quantity": 8,
+    "image_url": "assets/images/4k-monitor.jpg",
+    "description": "Anti-glare 27-inch UHD display with 99% sRGB accuracy, height-adjustable stand, and USB-C display input."
+  },
+  {
+    "product_id": 1005,
+    "sku": "TECH-MS-004",
+    "name": "Ergonomic Vertical Wireless Mouse",
+    "category": "Peripherals",
+    "price": 49.99,
+    "stock_quantity": 19,
+    "image_url": "assets/images/vertical-mouse.jpg",
+    "description": "Contoured 57-degree vertical mouse designed to reduce wrist strain during long coding sessions."
+  },
+  {
+    "product_id": 1006,
+    "sku": "TECH-NW-015",
+    "name": "8-Port Unmanaged Gigabit Switch",
+    "category": "Networking",
+    "price": 29.95,
+    "stock_quantity": 31,
+    "image_url": "assets/images/gigabit-switch.jpg",
+    "description": "Fanless steel-housing desktop network switch for reliable wired lab and workstation connections."
+  },
+  {
+    "product_id": 1007,
+    "sku": "TECH-MN-018",
+    "name": "15.6-Inch Portable USB-C Monitor",
+    "category": "Monitors",
+    "price": 159.00,
+    "stock_quantity": 2,
+    "image_url": "assets/images/portable-monitor.jpg",
+    "description": "Lightweight Full HD travel display powered by a single USB-C cable with magnetic protective cover."
+  },
+  {
+    "product_id": 1008,
+    "sku": "TECH-WC-007",
+    "name": "1080p Auto-Focus Privacy Webcam",
+    "category": "Peripherals",
+    "price": 54.00,
+    "stock_quantity": 0,
+    "image_url": "assets/images/webcam.jpg",
+    "description": "Full HD webcam with dual noise-reducing microphones and integrated physical privacy shutter."
+  },
+  {
+    "product_id": 1009,
+    "sku": "TECH-NW-022",
+    "name": "Cat6A Shielded Patch Cable (5-Pack)",
+    "category": "Networking",
+    "price": 18.99,
+    "stock_quantity": 45,
+    "image_url": "assets/images/cat6a-cables.jpg",
+    "description": "Snagless 5-foot 10Gbps Ethernet patch cables for clean rack and desktop network wiring."
+  },
+  {
+    "product_id": 1010,
+    "sku": "TECH-MN-030",
+    "name": "Dual-Arm Gas Spring Monitor Mount",
+    "category": "Monitors",
+    "price": 74.99,
+    "stock_quantity": 11,
+    "image_url": "assets/images/monitor-arm.jpg",
+    "description": "Heavy-duty VESA desk clamp mount supporting two monitors up to 32 inches with built-in cable channels."
+  }
+]
+
