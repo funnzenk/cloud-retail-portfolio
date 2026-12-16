@@ -73,7 +73,7 @@ This project grows alongside my coursework at Lansing Community College:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/funnzenk/cloud-retail-portfolio.git
    cd cloud-retail-portfolio
    ```
 
