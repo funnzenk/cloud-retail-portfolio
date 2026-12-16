@@ -32,8 +32,8 @@ cloud-retail-portfolio/
 │   │   └── styles.css         # Responsive layout & design tokens
 │   ├── js/
 │   │   └── app.js             # Client-side interactivity (In Progress)
-│   └── assets/
-│       └── images/            # Product & architecture visuals
+├── assets/
+│   └── images/                # Product & architecture visuals
 ├── backend/
 │   └── inventory_manager.py   # Python OOP inventory & order logic
 ├── data/
@@ -80,9 +80,9 @@ This project grows alongside my coursework at Lansing Community College:
 2. **Preview the frontend:**
    Open `frontend/index.html` directly in any modern web browser, or run a local development server:
    ```bash
-   python -m http.server 8000 --directory frontend
+   python -m http.server 8000
    ```
-   Then visit `http://localhost:8000` in your browser.
+   Then visit `http://localhost:8000/frontend/` in your browser.
 
 ---
 
