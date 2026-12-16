@@ -1,6 +1,8 @@
 /* =========================================
-   1. CSS Variables & Reset
+   1. CSS Variables & Global Reset
    ========================================= */
+
+/* Define reusable design tokens (colors, corners, shadows) for consistent theming */
 :root {
   --bg-page: #f8fafc;
   --bg-card: #ffffff;
@@ -19,12 +21,14 @@
   --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
 }
 
+/* Reset browser default margins/padding and include borders/padding in element widths */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* Set base typography, background, and readable line height across the page */
 body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: var(--bg-page);
@@ -32,12 +36,14 @@ body {
   line-height: 1.5;
 }
 
+/* Center content horizontally and cap line width on large desktop screens */
 .container {
   width: 92%;
   max-width: 1200px;
   margin: 0 auto;
 }
 
+/* Visually hide labels while keeping them accessible to screen readers */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -47,8 +53,10 @@ body {
 }
 
 /* =========================================
-   2. Header & Hero
+   2. Sticky Header & Hero Banner
    ========================================= */
+
+/* Keep the navigation bar pinned to the top of the viewport while scrolling */
 .site-header {
   background: var(--bg-card);
   border-bottom: 1px solid var(--border-color);
@@ -57,6 +65,7 @@ body {
   z-index: 100;
 }
 
+/* Align the brand logo on the left and nav links on the right */
 .header-content {
   display: flex;
   justify-content: space-between;
@@ -64,6 +73,7 @@ body {
   height: 64px;
 }
 
+/* Store brand title styling */
 .brand-logo {
   font-size: 1.35rem;
   font-weight: 700;
@@ -71,10 +81,12 @@ body {
   color: var(--text-main);
 }
 
+/* Highlight the "Tech" accent word in the primary brand color */
 .brand-logo span {
   color: var(--primary);
 }
 
+/* Horizontal flex list for navigation items */
 .nav-links {
   list-style: none;
   display: flex;
@@ -92,6 +104,7 @@ body {
   color: var(--primary);
 }
 
+/* High-contrast shopping cart button in the header */
 .cart-btn {
   background: var(--text-main);
   color: #ffffff;
@@ -102,6 +115,7 @@ body {
   cursor: pointer;
 }
 
+/* Full-width dark gradient banner introducing the storefront */
 .hero {
   background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
   color: #ffffff;
@@ -120,8 +134,10 @@ body {
 }
 
 /* =========================================
-   3. Filter & Search Bar
+   3. Catalog Filter & Search Controls
    ========================================= */
+
+/* Wrap filter pills and search input cleanly on smaller screens */
 .controls-bar {
   display: flex;
   flex-wrap: wrap;
@@ -130,12 +146,14 @@ body {
   margin-bottom: 2rem;
 }
 
+/* Group category filter buttons with even spacing */
 .filter-group {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
+/* Pill-shaped category filter buttons */
 .filter-btn {
   background: var(--bg-card);
   border: 1px solid var(--border-color);
@@ -146,6 +164,7 @@ body {
   color: var(--text-muted);
 }
 
+/* Highlight active category filter and hover state */
 .filter-btn.active,
 .filter-btn:hover {
   background: var(--primary);
@@ -153,6 +172,7 @@ body {
   border-color: var(--primary);
 }
 
+/* Search bar input for filtering by SKU or product name */
 #search-input {
   padding: 0.5rem 0.9rem;
   border: 1px solid var(--border-color);
@@ -164,6 +184,8 @@ body {
 /* =========================================
    4. Responsive Product Grid & Cards
    ========================================= */
+
+/* Auto-responsive grid: fits as many 280px+ columns as screen width allows */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -171,6 +193,7 @@ body {
   margin-bottom: 3rem;
 }
 
+/* Vertical flex card so footers and buttons stay aligned across rows */
 .product-card {
   background: var(--bg-card);
   border: 1px solid var(--border-color);
@@ -181,6 +204,7 @@ body {
   overflow: hidden;
 }
 
+/* Crop product photos to a uniform 180px height without distortion */
 .product-image {
   width: 100%;
   height: 180px;
@@ -189,6 +213,7 @@ body {
   display: block;
 }
 
+/* Fallback box styling when a product photo is not yet assigned */
 .product-image-placeholder {
   background: #e2e8f0;
   color: var(--text-muted);
@@ -200,6 +225,7 @@ body {
   font-size: 0.9rem;
 }
 
+/* Inner card padding; flex-grow stretches content to align bottom buttons */
 .product-info {
   padding: 1.25rem;
   display: flex;
@@ -207,6 +233,7 @@ body {
   flex-grow: 1;
 }
 
+/* Uppercase category tag above the product title */
 .product-category {
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -226,6 +253,7 @@ body {
   margin-bottom: 0.75rem;
 }
 
+/* Push price and Add-to-Cart button to the bottom of cards with varying text length */
 .product-desc {
   font-size: 0.9rem;
   color: var(--text-muted);
@@ -233,6 +261,7 @@ body {
   flex-grow: 1;
 }
 
+/* Price and inventory status badge row */
 .product-footer {
   display: flex;
   justify-content: space-between;
@@ -245,6 +274,7 @@ body {
   font-weight: 700;
 }
 
+/* Base pill badge styling for stock availability indicators */
 .stock-badge {
   font-size: 0.78rem;
   font-weight: 600;
@@ -252,21 +282,25 @@ body {
   border-radius: 999px;
 }
 
+/* Green badge: healthy stock level (> 3 units) */
 .in-stock {
   background: var(--badge-green-bg);
   color: var(--badge-green-text);
 }
 
+/* Amber badge: low stock warning (1–3 units remaining) */
 .low-stock {
   background: var(--badge-amber-bg);
   color: var(--badge-amber-text);
 }
 
+/* Red badge: zero inventory available */
 .out-of-stock {
   background: var(--badge-red-bg);
   color: var(--badge-red-text);
 }
 
+/* Full-width primary action button */
 .add-to-cart-btn {
   width: 100%;
   background: var(--primary);
@@ -283,14 +317,96 @@ body {
   background: var(--primary-hover);
 }
 
+/* Muted gray styling and blocked cursor when item is out of stock */
 .add-to-cart-btn:disabled {
   background: #94a3b8;
   cursor: not-allowed;
 }
 
 /* =========================================
-   5. Footer
+   5. Architecture Roadmap Section
    ========================================= */
+
+/* Section container separating the storefront catalog from project architecture notes */
+.architecture-section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--bg-page);
+}
+
+/* Constrain section intro paragraph width for comfortable reading */
+.architecture-section .section-header {
+  max-width: 720px;
+  margin-bottom: 2.5rem;
+}
+
+.architecture-section .section-header h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+
+.architecture-section .section-header p {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Responsive grid matching the product catalog's multi-column behavior */
+.architecture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Individual phase/layer card inside the architecture grid */
+.arch-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Phase/status pill label at the top of each architecture card */
+.arch-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  background: #eff6ff;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.arch-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.6rem;
+  color: var(--text-main);
+}
+
+.arch-card p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Inline code pill styling for file paths and tech names (e.g., data/store.db) */
+.arch-card code {
+  background: #f1f5f9;
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+  color: var(--text-main);
+}
+
+/* =========================================
+   6. Site Footer
+   ========================================= */
+
+/* Bottom border and centered portfolio attribution text */
 .site-footer {
   border-top: 1px solid var(--border-color);
   padding: 2rem 0;
@@ -298,3 +414,4 @@ body {
   color: var(--text-muted);
   font-size: 0.9rem;
 }
+
