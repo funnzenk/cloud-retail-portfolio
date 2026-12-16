@@ -6,7 +6,7 @@
     "category": "Peripherals",
     "price": 89.99,
     "stock_quantity": 24,
-    "image_url": "assets/images/keyboard.jpg",
+    "image_url": "assets/images/keyboard.jpeg",
     "description": "Compact 75% wireless mechanical keyboard with hot-swappable tactile switches and USB-C charging."
   },
   {
@@ -16,7 +16,7 @@
     "category": "Peripherals",
     "price": 64.50,
     "stock_quantity": 12,
-    "image_url": "assets/images/usbc-dock.jpg",
+    "image_url": "assets/images/usbc-dock.jpeg",
     "description": "Dual HDMI 4K output, Gigabit Ethernet, SD card reader, and 100W Power Delivery pass-through."
   },
   {
@@ -26,7 +26,7 @@
     "category": "Networking",
     "price": 149.00,
     "stock_quantity": 3,
-    "image_url": "assets/images/wifi-router.jpg",
+    "image_url": "assets/images/wifi-router.jpeg",
     "description": "High-throughput home lab router with VLAN tagging, WPA3 security, and built-in OpenVPN server."
   },
   {
@@ -36,7 +36,7 @@
     "category": "Monitors",
     "price": 329.99,
     "stock_quantity": 8,
-    "image_url": "assets/images/4k-monitor.jpg",
+    "image_url": "assets/images/4k-monitor.jpeg",
     "description": "Anti-glare 27-inch UHD display with 99% sRGB accuracy, height-adjustable stand, and USB-C display input."
   },
   {
@@ -46,7 +46,7 @@
     "category": "Peripherals",
     "price": 49.99,
     "stock_quantity": 19,
-    "image_url": "assets/images/vertical-mouse.jpg",
+    "image_url": "assets/images/vertical-mouse.jpeg",
     "description": "Contoured 57-degree vertical mouse designed to reduce wrist strain during long coding sessions."
   },
   {
@@ -56,7 +56,7 @@
     "category": "Networking",
     "price": 29.95,
     "stock_quantity": 31,
-    "image_url": "assets/images/gigabit-switch.jpg",
+    "image_url": "assets/images/gigabit-switch.jpeg",
     "description": "Fanless steel-housing desktop network switch for reliable wired lab and workstation connections."
   },
   {
@@ -66,7 +66,7 @@
     "category": "Monitors",
     "price": 159.00,
     "stock_quantity": 2,
-    "image_url": "assets/images/portable-monitor.jpg",
+    "image_url": "assets/images/portable-monitor.jpeg",
     "description": "Lightweight Full HD travel display powered by a single USB-C cable with magnetic protective cover."
   },
   {
@@ -76,7 +76,7 @@
     "category": "Peripherals",
     "price": 54.00,
     "stock_quantity": 0,
-    "image_url": "assets/images/webcam.jpg",
+    "image_url": "assets/images/webcam.jpeg",
     "description": "Full HD webcam with dual noise-reducing microphones and integrated physical privacy shutter."
   },
   {
@@ -86,7 +86,7 @@
     "category": "Networking",
     "price": 18.99,
     "stock_quantity": 45,
-    "image_url": "assets/images/cat6a-cables.jpg",
+    "image_url": "assets/images/cat6a-cables.jpeg",
     "description": "Snagless 5-foot 10Gbps Ethernet patch cables for clean rack and desktop network wiring."
   },
   {
@@ -96,7 +96,7 @@
     "category": "Monitors",
     "price": 74.99,
     "stock_quantity": 11,
-    "image_url": "assets/images/monitor-arm.jpg",
+    "image_url": "assets/images/monitor-arm.jpeg",
     "description": "Heavy-duty VESA desk clamp mount supporting two monitors up to 32 inches with built-in cable channels."
   }
 ]
